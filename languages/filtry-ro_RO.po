@@ -1,0 +1,348 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Filtry 0.10\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/filtry\n"
+"POT-Creation-Date: 2026-12-08T06:12:19+00:00\n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Romanian\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2);\n"
+"X-Domain: filtry\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: filtry.php src/Admin/Settings.php:122 src/Admin/Settings.php:123
+msgid "Filtry"
+msgstr "Filtry"
+
+#. Plugin URI of the plugin
+#: filtry.php
+msgid "https://filtry.stoilyankov.com/"
+msgstr "https://filtry.stoilyankov.com/"
+
+#. Description of the plugin
+#: filtry.php
+msgid ""
+"Lightning-fast WooCommerce filters that make shopping a breeze! More finds, "
+"more sales, less fuss!"
+msgstr ""
+"Filtre WooCommerce ultrarapide care fac cumpărăturile simple! Mai multe "
+"descoperiri, mai multe vânzări, mai puține bătăi de cap!"
+
+#. Author of the plugin
+#: filtry.php
+msgid "Stoil Yankov"
+msgstr "Stoil Yankov"
+
+#. Author URI of the plugin
+#: filtry.php
+msgid "https://stoilyankov.com"
+msgstr "https://stoilyankov.com"
+
+#: src/Core/Widget.php:11
+msgid "Filtry WooCommerce Filters"
+msgstr "Filtry - filtre WooCommerce"
+
+#: src/Core/Widget.php:13
+msgid "Products filters"
+msgstr "Filtre de produse"
+
+#: src/Core/Widget.php:40 src/Utils/View.php:26
+#: src/assets/dist/settings/base.js:9
+msgid "Filters"
+msgstr "Filtre"
+
+#: src/Dto/FiltersCollection.php:100
+msgid "Not an instance of a filter"
+msgstr "Nu este o instanță de filtru"
+
+#: src/Dto/TermCollection.php:58
+msgid "Not an instance of a Term"
+msgstr "Nu este o instanță de termen"
+
+#: src/templates/filters.php:32
+#, php-format
+msgid "Toggle %s filter options"
+msgstr "Afișează/ascunde opțiunile filtrului %s"
+
+#: src/templates/filters/sort-options.php:4 src/assets/dist/settings/base.js:9
+msgid "Sort"
+msgstr "Sortare"
+
+#: src/templates/load-more-button.php:22
+msgid "Previous page"
+msgstr "Pagina anterioară"
+
+#: src/templates/load-more-button.php:27
+msgid "Show more"
+msgstr "Arată mai multe"
+
+#: src/templates/mobile-filters-open-button.php:1
+#: src/templates/mobile-filters-open-button.php:2
+msgid "Open Filters"
+msgstr "Deschide filtrele"
+
+#: src/templates/popup-controls.php:5 src/templates/widget/widget.php:13
+msgid "Close filters"
+msgstr "Închide filtrele"
+
+#: src/templates/popup-controls.php:9 src/templates/reset-button.php:1
+msgid "Reset"
+msgstr "Resetează"
+
+#: src/templates/popup-controls.php:13 src/templates/submit-button.php:2
+msgid "Apply"
+msgstr "Aplică"
+
+#: src/templates/popup-toggle.php:16
+msgid "Toggle filters"
+msgstr "Afișează/ascunde filtrele"
+
+#. translators: %d: total results
+#: src/templates/result-count.php:33
+#, php-format
+msgid "%d result"
+msgid_plural "%d results"
+msgstr[0] "%d rezultat"
+msgstr[1] "%d rezultate"
+msgstr[2] "%d de rezultate"
+
+#. translators: 1: current results 2: total results
+#: src/templates/result-count.php:38
+#, php-format
+msgid "%1$d of %2$d results"
+msgstr "%1$d din %2$d rezultate"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Enabled"
+msgstr "Activat"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Filter Name"
+msgstr "Numele filtrului"
+
+#: src/assets/dist/settings/base.js:9
+msgid "How the filter name will be displayed on the website"
+msgstr "Cum va fi afișat numele filtrului pe site"
+
+#: src/assets/dist/settings/base.js:9
+msgid "View Type"
+msgstr "Tip de afișare"
+
+#: src/assets/dist/settings/base.js:9
+msgid "How the filter will be displayed on the website"
+msgstr "Cum va fi afișat filtrul pe site"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Radio"
+msgstr "Radio"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Checkbox"
+msgstr "Checkbox"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Logic"
+msgstr "Logică"
+
+#: src/assets/dist/settings/base.js:9
+msgid "AND"
+msgstr "ȘI"
+
+#: src/assets/dist/settings/base.js:9
+msgid "OR"
+msgstr "SAU"
+
+#: src/assets/dist/settings/base.js:9
+msgid "How to sort the terms inside of filter block"
+msgstr "Cum se sortează termenii în blocul de filtru"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Count"
+msgstr "Număr"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Title"
+msgstr "Titlu"
+
+#: src/assets/dist/settings/base.js:9
+msgid "ID"
+msgstr "ID"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Sort Order"
+msgstr "Ordine de sortare"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Order of sorting (ASC or DESC)"
+msgstr "Ordinea de sortare (ASC sau DESC)"
+
+#: src/assets/dist/settings/base.js:9
+msgid "ASC"
+msgstr "ASC"
+
+#: src/assets/dist/settings/base.js:9
+msgid "DESC"
+msgstr "DESC"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Collapsable"
+msgstr "Pliabil"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Enable the category box to be collapsable"
+msgstr "Permite ca blocul de categorie să fie pliabil"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Filtry Settings"
+msgstr "Setări Filtry"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Settings"
+msgstr "Setări"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Design"
+msgstr "Design"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Disable styles"
+msgstr "Dezactivează stilurile"
+
+#: src/assets/dist/settings/base.js:9
+msgid ""
+"Disable styles that come with the plugin. Usefull if you want to style the "
+"filters yourself"
+msgstr ""
+"Dezactivează stilurile incluse în plugin. Util dacă doriți să stilizați "
+"singur filtrele"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Primary color"
+msgstr "Culoare principală"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Secondary color"
+msgstr "Culoare secundară"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Accent color"
+msgstr "Culoare de accent"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Mobiel Floatin Button Position"
+msgstr "Poziția butonului flotant pe mobil"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Bottom Right"
+msgstr "Dreapta jos"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Bottom Left"
+msgstr "Stânga jos"
+
+#: src/assets/dist/settings/base.js:9
+msgid "None"
+msgstr "Niciuna"
+
+#: src/assets/dist/settings/base.js:9
+msgid ""
+"Position of the floating button on mobile devices. Mobile filters must be "
+"enabled first"
+msgstr ""
+"Poziția butonului flotant pe dispozitivele mobile. Filtrele pentru mobil "
+"trebuie activate mai întâi"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Show terms count"
+msgstr "Afișează numărul de produse"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Show the count of products in a category"
+msgstr "Afișează numărul de produse dintr-o categorie"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Dynamic recount"
+msgstr "Renumărare dinamică"
+
+#: src/assets/dist/settings/base.js:9
+msgid ""
+"Count the numbers of products in a category depending on the currently "
+"selected filters"
+msgstr ""
+"Numără produsele dintr-o categorie în funcție de filtrele selectate în acel "
+"moment"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Hide Empty"
+msgstr "Ascunde categoriile goale"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Hide categories with 0 products"
+msgstr "Ascunde categoriile cu 0 produse"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Selected First"
+msgstr "Filtrele selectate primele"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Show selected filters on top"
+msgstr "Afișează filtrele selectate în partea de sus"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Autosubmit"
+msgstr "Aplicare automată"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Apply a filter immediatelly after it's toggled on or off"
+msgstr "Aplică un filtru imediat după ce este activat sau dezactivat"
+
+#: src/assets/dist/settings/base.js:9
+msgid "AJAX Reload"
+msgstr "Reîncărcare AJAX"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Apply filters without refreshing the page"
+msgstr "Aplică filtrele fără reîncărcarea paginii"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Infinity loading"
+msgstr "Încărcare infinită"
+
+#: src/assets/dist/settings/base.js:9
+msgid ""
+"Load products at the bottom of the list instead of going to a next page. "
+"Removes the pagination and adds a button to load more products at the end of"
+" the list."
+msgstr ""
+"Încarcă produsele la finalul listei în loc să treacă la pagina următoare. "
+"Elimină paginarea și adaugă un buton pentru a încărca mai multe produse la "
+"finalul listei."
+
+#: src/assets/dist/settings/base.js:9
+msgid "Loader animation"
+msgstr "Animație de încărcare"
+
+#: src/assets/dist/settings/base.js:9
+msgid ""
+"Add loader animation while the next page of products is loading in AJAX mode"
+msgstr ""
+"Adaugă o animație de încărcare în timp ce următoarea pagină de produse se "
+"încarcă în modul AJAX"
+
+#: src/assets/dist/settings/base.js:9
+msgid "Mobile Filters"
+msgstr "Filtre pentru mobil"
+
+#: src/assets/dist/settings/base.js:9
+msgid ""
+"Move the filtrers on mobile to a fullscreen popup and add a floating button "
+"to open and close the popup"
+msgstr ""
+"Mută filtrele pe mobil într-un popup pe tot ecranul și adaugă un buton "
+"flotant pentru a deschide și închide popup-ul"
